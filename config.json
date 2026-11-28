@@ -1853,7 +1853,7 @@
  },
  "channels": {
   "beds24": {
-   "on": true,
+   "on": false,
    "test": true,
    "rooms": {},
    "houseRoomId": "",
