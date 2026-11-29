@@ -461,7 +461,7 @@
    ],
    "active": true,
    "online": true,
-   "blurb": "The whole house and spa just for your group, up to 16 guests: 8 bedrooms, kitchen, 2 living rooms, hot tub and sauna. Friday and Saturday nights, and you can add nights either side.",
+   "blurb": "The whole house and spa just for your group, up to 16 guests: 8 bedrooms, kitchen, 2 living rooms, hot tub and sauna. Friday and Saturday nights, and you can add nights either side for £900 a night.",
    "times": {
     "default": {
      "checkIn": "16:00",
@@ -496,7 +496,8 @@
    "mustInclude": [
     5,
     6
-   ]
+   ],
+   "nightOther": 900
   },
   "treat": {
    "name": "Treatments only",
