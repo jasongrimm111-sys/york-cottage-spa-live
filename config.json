@@ -1863,7 +1863,48 @@
    "daysAhead": 365,
    "list": "both",
    "treatmentsIncluded": true,
-   "propertyId": ""
+   "propertyId": "",
+   "prices": {
+    "t-king-true": {
+     "h24": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "h48": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "h96": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "later": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "extraPct": 10
+    }
+   }
   }
  }
 }
