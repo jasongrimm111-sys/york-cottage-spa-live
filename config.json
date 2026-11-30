@@ -2081,6 +2081,7 @@
   }
  },
  "payments": {
+  "stripePk": "pk_test_51Uh1cbE1RQgJG6Z0y20l21QY3JSBFz8YHKVKIz72DHi824hM7JH9XXZki9Yyssxlw1cUyCZlaweV1zWy7XXZ00De00nhsyZHOx",
   "methods": {
    "card": true,
    "applepay": true,
