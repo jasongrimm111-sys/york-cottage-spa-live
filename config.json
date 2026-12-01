@@ -267,7 +267,7 @@
    "max": 6,
    "food": true,
    "benefits": [
-    "Spa pool, sauna & relaxation lounge",
+    "Jacuzzi, sauna & relaxation lounge",
     "Lunch: afternoon tea or grazing board",
     "20-minute massage or facial each",
     "Towel, robe & slippers"
@@ -302,13 +302,13 @@
    "max": 6,
    "food": false,
    "benefits": [
-    "Spa pool, sauna & relaxation lounge",
+    "Jacuzzi, sauna & relaxation lounge",
     "Hot & cold drinks",
     "Towel & robe"
    ],
    "active": true,
    "online": true,
-   "blurb": "Just the spa: pool, sauna and relaxation lounge, with hot & cold drinks, towel and robe. No food or treatment.",
+   "blurb": "Just the spa: jacuzzi, sauna and relaxation lounge, with hot & cold drinks, towel and robe. No food or treatment.",
    "pay": {
     "deposit": 100
    },
@@ -457,13 +457,13 @@
    "food": false,
    "benefits": [
     "Exclusive use of the house & spa",
-    "Hot tub & sauna",
+    "Jacuzzi & sauna",
     "Full kitchen & 2 living rooms",
     "A basket of firewood"
    ],
    "active": true,
    "online": true,
-   "blurb": "The whole house and spa just for your group, up to 16 guests: 8 bedrooms, kitchen, 2 living rooms, hot tub and sauna. Friday and Saturday nights, and you can add nights either side for £900 a night.",
+   "blurb": "The whole house and spa just for your group, up to 16 guests: 8 bedrooms, kitchen, 2 living rooms, jacuzzi and sauna. Friday and Saturday nights, and you can add nights either side for £900 a night.",
    "times": {
     "default": {
      "checkIn": "16:00",
