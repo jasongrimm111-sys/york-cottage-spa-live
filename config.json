@@ -2189,6 +2189,6 @@
  },
  "chat": {
   "on": true,
-  "style": "Be warm, calm and welcoming, like a friendly receptionist. Use the guest’s name if they give it."
+  "style": "Be warm, calm and welcoming, like a friendly receptionist. Use the guest’s name if they give it.\nWhere it fits, gently mention something that would make their visit better, like adding a treatment or afternoon tea. Never be pushy."
  }
 }
