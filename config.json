@@ -102,7 +102,8 @@
  ],
  "spa": {
   "capacity": 6,
-  "changeover": 30
+  "changeover": 30,
+  "groupMax": 12
  },
  "sessions": [
   {
