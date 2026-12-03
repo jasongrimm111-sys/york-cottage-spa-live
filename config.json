@@ -140,8 +140,7 @@
     3,
     4,
     5,
-    6,
-    0
+    6
    ],
    "active": true,
    "length": "half"
@@ -162,10 +161,28 @@
     3,
     4,
     5,
-    6,
-    0
+    6
    ],
    "active": true
+  },
+  {
+   "id": "day-sun",
+   "product": "day",
+   "name": "Sunday group",
+   "start": "12:00",
+   "end": "17:00",
+   "arrive": "11:45",
+   "length": "sunday",
+   "cap": 12,
+   "min": 6,
+   "max": 12,
+   "days": [
+    0
+   ],
+   "active": true,
+   "price": 120,
+   "noGroupDiscount": true,
+   "noChangeover": true
   },
   {
    "id": "acc-am",
@@ -202,8 +219,7 @@
     3,
     4,
     5,
-    6,
-    0
+    6
    ],
    "active": true
   },
@@ -223,8 +239,7 @@
     3,
     4,
     5,
-    6,
-    0
+    6
    ],
    "active": true
   },
